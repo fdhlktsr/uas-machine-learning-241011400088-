@@ -52,5 +52,4 @@ Semua model dan metrik (`StandardScaler`, `KMeans`, `PCA`, `silhouette_score`, `
 ### Bagian D & Bonus
 - Jawaban konsep D1–D5 ada di notebook (D5 dilengkapi eksperimen reward langkah +1).
 - Bonus: hasil implementasi sendiri **sama dengan scikit-learn** (scaler, inertia, silhouette, explained variance, loading). Selisih kecil pada K-Means di ruang PCA berasal dari inisialisasi `k-means++` dengan `n_init=10` (inertia 57,9853 vs 57,9624).
-- Jawaban konsep D1–D5 ada di notebook (D5 dilengkapi eksperimen reward langkah +1).
-- Bonus: hasil implementasi sendiri **sama dengan scikit-learn** (scaler, inertia, silhouette, explained variance, loading). Selisih kecil pada K-Means di ruang PCA berasal dari inisialisasi `k-means++` dengan `n_init=10` (inertia 57,9853 vs 57,9624).
+
